@@ -74,13 +74,11 @@
                         class="row g-0 border shadow rounded-4 overflow-hidden flex-md-row p-5 shadow-sm h-md-250 position-relative mt-4">
                         <h2 class="mb-4 fw-bold">第一步 · 选一个启动器</h2>
                         <p class="mt-1 mb-0">
-                            许多启动器已经把渲染龙的着色器加载能力内置好了：装好之后打开对应的开关，游戏就能直接读取第三方红显和光影，不用手动改包，也不用再装额外的模组。
-                            <br><br>
-                            按设备选择启动器：Windows 用&nbsp;<b class="text-pink">LeviLauncher</b>&nbsp;，Android 用&nbsp;<b
-                                class="text-pink">LeviLaunchroid</b>&nbsp;，iOS 用&nbsp;<b class="text-pink">Hynis
+                            按设备选择启动器：Windows 用&nbsp;<b class="text-pink">LeviLauncher + BetterRenderDragon</b>&nbsp;，Android 用&nbsp;<b
+                                class="text-pink">LeviLaunchroid + MaterialBinLoader2</b>&nbsp;，iOS 用&nbsp;<b class="text-pink">Hynis
                                 Loader</b>&nbsp;。
                             <br><br>
-                            注意，LeviLaunchroid 只提供启动器和模组加载环境，还要再单独装一个光影模组才能真正读取光影。
+                            LeviLauncher v1.0.0 起不再内置渲染龙光影开关，Windows 和 Android 都需要另外安装对应的光影模组。请确保游戏、光影包和光影模组的版本相互兼容。
                         </p>
                     </div>
 
@@ -101,10 +99,12 @@
                                     </div>
                                     <div class="content">
                                         Windows 基岩版多版本管理工具和 Mod 平台<br>
-                                        选择 &nbsp;<b class="text-pink">实例设置»功能»启动渲染龙光影加载</b>&nbsp;
+                                        在模组页面导入与你的游戏版本兼容的 <b class="text-pink">BetterRenderDragon.dll</b>，再通过启动器启动游戏。
                                     </div>
                                     <a class="button is-danger has-text-white"
                                         href="https://levilauncher.levimc.org/zh-CN/">了解更多 »</a>
+                                    <a class="button is-danger is-outlined"
+                                        href="https://github.com/QYCottage/BetterRenderDragon/releases">光影模组 »</a>
                                 </div>
                             </div>
                         </div>
@@ -163,16 +163,13 @@
                     <!-- ============ 第二组：光影模组 ============ -->
                     <div
                         class="row g-0 border shadow rounded-4 overflow-hidden flex-md-row p-5 shadow-sm h-md-250 position-relative mt-5">
-                        <h2 class="mb-4 fw-bold">第二步 · 或者注入一个光影模组</h2>
+                        <h2 class="mb-4 fw-bold">第二步 · 安装对应的光影模组</h2>
                         <p class="mt-1 mb-0">
-                            不想用启动器（或者设备上根本没有可用的启动器）时，可以给现有的基岩版注入一份光影模组，让游戏能读取资源包里的着色器代码——这就是「光影模组」。
+                            Android 在 LeviLaunchroid 中安装&nbsp;<b class="text-pink">MaterialBinLoader2</b>&nbsp;；
+                            Windows 在 LeviLauncher 中安装&nbsp;<b class="text-pink">BetterRenderDragon</b>&nbsp;。
+                            安装与游戏版本匹配的模组后，游戏才能读取资源包里的第三方着色器。
                             <br><br>
-                            Android 用&nbsp;<b class="text-pink">MaterialBinLoader2</b>&nbsp;，它通常配合上面那类能加载模组的启动器（例如
-                            LeviLaunchroid）使用；Windows 用&nbsp;<b
-                                class="text-pink">BetterRenderDragon</b>&nbsp;（注入原版游戏，无需改包）或&nbsp;<b
-                                class="text-pink">Matjet</b>&nbsp;（直接替换着色器文件）。
-                            <br><br>
-                            启动器内置加载光影功能就不必再装光影模组。
+                            Windows 也可以使用&nbsp;<b class="text-pink">Matject</b>&nbsp;直接替换着色器文件，这是另一种安装方式。iOS 的 HynisLoader 已提供光影加载功能。
                         </p>
                     </div>
 
@@ -215,12 +212,12 @@
                                     </div>
                                     <div class="content">
                                         允许资源包读取着色器代码<br>
-                                        Windows 系统无需改包即可启动光影
+                                        Windows：配合 LeviLauncher 使用，无需手动改包
                                     </div>
                                     <a class="button is-danger has-text-white"
                                         href="https://github.com/QYCottage/BetterRenderDragon">了解更多 »</a>
                                     <a class="button is-danger is-outlined"
-                                        href="https://github.com/QYCottage/BetterRenderDragon/releases">使用旧版 »</a>
+                                        href="https://github.com/QYCottage/BetterRenderDragon/releases">下载模组 »</a>
                                 </div>
                             </div>
                         </div>
@@ -234,7 +231,7 @@
                                             </figure>
                                         </div>
                                         <div class="media-content">
-                                            <p class="title is-5">Matjet</p>
+                                            <p class="title is-5">Matject</p>
                                         </div>
                                     </div>
                                     <div class="content">
