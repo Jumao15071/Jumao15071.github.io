@@ -76,19 +76,20 @@
         <h2><strong>启动器开光影的方法</strong></h2>
         <h3>开启第三方渲染龙光影本质上就是在原版游戏文件里装了个能读取修改着色器的光影模组，就像Java版那样。因此使用基岩版启动器最为方便。</h3>
         <h3><strong>LeviLauncher</strong></h3>
-        <p>LeviLauncher 是一款 Windows 基岩版多版本管理工具和 Mod 平台，启动器内置了第三方渲染龙光影的加载能力。</p>
+        <p>LeviLauncher 是一款 Windows 基岩版多版本管理工具和 Mod 平台。自 v1.0.0 起，启动器不再内置渲染龙光影加载开关，需要配合 BetterRenderDragon 模组使用。</p>
+        <p><em>本站教程更新：2026年12月30日。旧版启动器的内置光影开关已移除。</em></p>
         <p>下载地址↓</p>
-        <p><a href="https://levilauncher.levimc.org/zh-CN/" target="_blank" rel="noopener noreferrer">https://levilauncher.levimc.org/zh-CN/</a></p>
+        <p><a href="https://levilauncher.levimc.org/zh-CN/" target="_blank" rel="noopener noreferrer">LeviLauncher 官网</a> · <a href="https://github.com/LiteLDev/LeviLauncher/releases" target="_blank" rel="noopener noreferrer">LeviLauncher Releases</a></p>
+        <p>光影模组：<a href="https://github.com/QYCottage/BetterRenderDragon/releases" target="_blank" rel="noopener noreferrer">BetterRenderDragon Releases</a></p>
         <p>使用步骤：</p>
         <ol>
-            <li>选择  <strong>实例设置»功能»启动渲染龙光影加载</strong> 并打开。</li>
-            <li>准备任意资源包 xxx.mcpack 格式的光影，选择导入再点击文件。 或者在 CurseForge 选择光影下载，如 红区亮显夜矿透 RedstoneTech Shader、弥浪隐霄 FirmamentCraft Shader 或 各类 Newb 改版光影。 <u><strong>注意千万别选错光影适配的版本了！</strong></u></li>
-            <li>打开游戏，装载资源包到全局或地图中，就能直接读取第三方红显和光影，不用再装额外的模组。</li>
+            <li>确认游戏版本在 BetterRenderDragon 所支持的版本范围内，然后从 Releases 下载对应版本的 BetterRenderDragon.dll。</li>
+            <li>打开 LeviLauncher，进入对应游戏实例的<strong>模组</strong>页面，选择导入 .zip/.dll，导入 BetterRenderDragon.dll。</li>
+            <li>准备 .mcpack 格式的光影资源包并导入，例如 <a href="../redzone.html">红区亮显夜矿透（RedstoneTech Shader）</a>。<u><strong>注意游戏、光影和加载器的版本都要匹配！</strong></u></li>
+            <li>通过 LeviLauncher 启动游戏，在全局资源或世界资源包中启用光影，点击齿轮选择需要的子包。</li>
         </ol>
-        <figure class="opus-fig">
-        <img src="../../assets/articles/cv53387200/895c5d88b9b6.webp" width="1024" height="1080" alt="打开启动渲染龙光影加载" loading="lazy">
-        <figcaption class="fig-caption">打开启动渲染龙光影加载</figcaption>
-    </figure>
+        <p><strong>红区亮显夜矿透 26.60+ 子包选择：</strong>选择“默认 [Default]”可显示区块边界；选择“亮度显示 [LightOverlay]”可同时显示亮度数字。带有“无区块显示 [NoChunkBorders]”的子包会关闭区块边界。</p>
+        <p><strong>如果矿透模式的石头、泥土等方块发黑：</strong>说明着色器可能未正常加载。原版渲染不支持这类不透明方块使用透明贴图，正确的矿透效果应显示为线框。请按上述安装步骤检查光影加载器和游戏版本。</p>
         <figure class="opus-fig">
         <img src="../../assets/articles/cv53387200/06abd7555d20.webp" width="1024" height="1080" alt="注意光影版本必须与游戏版本一致" loading="lazy">
         <figcaption class="fig-caption">注意光影版本必须与游戏版本一致</figcaption>
